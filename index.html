@@ -12,7 +12,7 @@
 </script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="福岡の賃貸・マイホーム購入はLIFE株式会社へ。仲介手数料50%OFF。LINEで気軽に相談できる福岡市の不動産会社です。" name="description"/>
+<meta content="福岡の賃貸・マイホーム購入はLIFE株式会社へ。LINEで気軽に相談できる福岡市の不動産会社です。" name="description"/>
 <title>福岡の不動産なら LIFE株式会社 | 賃貸・売買・不動産管理</title>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -350,7 +350,7 @@
   "url": "https://life-fudosan.com",
   "logo": "https://life-fudosan.com/logo.png",
   "image": "https://life-fudosan.com/logo.png",
-  "description": "福岡市の不動産会社。賃貸・売買・不動産福利厚生・テナント紹介・不動産管理。仲介手数料50%OFF。",
+  "description": "福岡市の不動産会社。賃貸・売買・不動産福利厚生・テナント紹介・不動産管理。",
   "telephone": "070-8333-8023",
   "address": {
     "@type": "PostalAddress",
@@ -378,13 +378,12 @@
   "areaServed": {
     "@type": "City",
     "name": "福岡市"
-  },
-  "priceRange": "仲介手数料50%OFF"
+  }
 }
 </script>
 <meta property="og:type" content="website">
 <meta property="og:title" content="福岡の不動産なら LIFE株式会社 | 賃貸・売買・不動産管理">
-<meta property="og:description" content="福岡の賃貸・マイホーム購入はLIFE株式会社へ。仲介手数料50%OFF。LINEで気軽に相談できます。">
+<meta property="og:description" content="福岡の賃貸・マイホーム購入はLIFE株式会社へ。LINEで気軽に相談できます。">
 <meta property="og:url" content="https://life-fudosan.com/">
 <meta property="og:image" content="https://life-fudosan.com/img/og-image.jpg">
 <meta property="og:site_name" content="LIFE株式会社">
@@ -493,113 +492,7 @@
 </a>
 </div>
 </div>
-<!-- FEE -->
-<div class="fee-section fade">
-<span class="fee-en">Commission Fee</span>
-<div class="fee-number-wrap">
-<span class="fee-num" id="feeNum">0</span>
-<span class="fee-pct">%</span>
-</div>
-<span class="fee-off">O F F</span>
-<p class="fee-text">賃貸の仲介手数料を50%OFFでご提供しています。<br/>少しでも余裕のある暮らしを届けたい、その想いから。</p>
-</div>
 
-<!-- SIMULATOR -->
-<div class="sim-section fade">
-  <span class="sim-en">Cost Simulator</span>
-  <h2 class="sim-title">初期費用シミュレーター</h2>
-  <p class="sim-lead">家賃・敷金・礼金を設定するだけで、一般的な会社とLIFEの初期費用を比較できます。</p>
-  <div class="sim-body">
-    <!-- 入力 -->
-    <div class="sim-inputs">
-      <div>
-        <span class="sim-input-label">月 額 家 賃</span>
-        <div class="sim-rent-display"><span id="simRentVal">80,000</span><span>円</span></div>
-        <input class="sim-slider" id="simRent" max="200000" min="30000" step="1000" type="range" value="80000"/>
-        <div style="display:flex;justify-content:space-between;margin-top:6px;">
-          <span style="font-size:10px;color:var(--gray);">3万円</span>
-          <span style="font-size:10px;color:var(--gray);">20万円</span>
-        </div>
-      </div>
-      <div>
-        <span class="sim-input-label">敷 金</span>
-        <div class="sim-select-wrap">
-          <select id="simShikikin">
-            <option value="0">なし（0ヶ月）</option>
-            <option value="1" selected>1ヶ月</option>
-            <option value="2">2ヶ月</option>
-          </select>
-        </div>
-      </div>
-      <div>
-        <span class="sim-input-label">礼 金</span>
-        <div class="sim-select-wrap">
-          <select id="simReikin">
-            <option value="0">なし（0ヶ月）</option>
-            <option value="1" selected>1ヶ月</option>
-            <option value="2">2ヶ月</option>
-          </select>
-        </div>
-      </div>
-      <div class="sim-note">※ 目安の試算です。保証会社費用・鍵交換費用等は含みません。AD物件の場合、仲介手数料がさらに安くなるケースがあります。</div>
-    </div>
-    <!-- 結果 -->
-    <div>
-      <table class="sim-table">
-        <thead>
-          <tr>
-            <th>項目</th>
-            <th>一般的な会社</th>
-            <th class="sim-th-life">LIFE</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>敷金</td>
-            <td id="r-shikikin-g">—</td>
-            <td class="sim-life-col" id="r-shikikin-l">—</td>
-          </tr>
-          <tr>
-            <td>礼金</td>
-            <td id="r-reikin-g">—</td>
-            <td class="sim-life-col" id="r-reikin-l">—</td>
-          </tr>
-          <tr>
-            <td>前家賃（1ヶ月）</td>
-            <td id="r-mae-g">—</td>
-            <td class="sim-life-col" id="r-mae-l">—</td>
-          </tr>
-          <tr>
-            <td>仲介手数料（税込）</td>
-            <td id="r-fee-g">—</td>
-            <td class="sim-life-col sim-fee" id="r-fee-l">—</td>
-          </tr>
-          <tr>
-            <td>火災保険（目安）</td>
-            <td>約15,000円</td>
-            <td class="sim-life-col">約15,000円</td>
-          </tr>
-          <tr class="sim-total-row">
-            <td>合計（目安）</td>
-            <td id="r-total-g">—</td>
-            <td class="sim-life-col" id="r-total-l">—</td>
-          </tr>
-        </tbody>
-      </table>
-      <div class="sim-saving">
-        <span class="sim-saving-label">L I F E な ら</span>
-        <span class="sim-saving-num" id="r-saving">—</span>
-        <span class="sim-saving-unit">円お得</span>
-      </div>
-      <div style="margin-top:24px;text-align:center;">
-        <a class="btn-line-cta" href="https://lin.ee/xNyg5u7" onclick="gtag('event','line_click',{'event_category':'contact','event_label':'simulator_line'})" rel="noopener" target="_blank">
-          <svg height="18" viewbox="0 0 24 24" width="18"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.105.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314" fill="white"/></svg>
-          この金額でLINE相談する
-        </a>
-      </div>
-    </div>
-  </div>
-</div>
 
 <footer>
 <div class="footer-inner">
@@ -662,65 +555,6 @@
   }, { threshold: 0.1 });
   document.querySelectorAll('.fade').forEach(el => obs.observe(el));
 
-  // count-up for fee number
-  const feeEl = document.getElementById('feeNum');
-  let counted = false;
-  const feeObs = new IntersectionObserver((entries) => {
-    entries.forEach((e) => {
-      if (e.isIntersecting && !counted) {
-        counted = true;
-        const target = 50;
-        const duration = 1200;
-        const start = performance.now();
-        function step(now) {
-          const elapsed = now - start;
-          const progress = Math.min(elapsed / duration, 1);
-          // ease-out cubic
-          const eased = 1 - Math.pow(1 - progress, 3);
-          feeEl.textContent = Math.round(eased * target);
-          if (progress < 1) requestAnimationFrame(step);
-        }
-        requestAnimationFrame(step);
-        feeObs.disconnect();
-      }
-    });
-  }, { threshold: 0.4 });
-  if (feeEl) feeObs.observe(feeEl.closest('.fee-section'));
-
-  // Simulator
-  function fmt(n) { return Math.round(n).toLocaleString('ja-JP'); }
-  function calcSim() {
-    const rent     = parseInt(document.getElementById('simRent').value);
-    const shikikin = parseInt(document.getElementById('simShikikin').value);
-    const reikin   = parseInt(document.getElementById('simReikin').value);
-
-    const shikikinAmt = rent * shikikin;
-    const reikinAmt   = rent * reikin;
-    const mae         = rent;
-    const insurance   = 15000;
-    const feeG        = Math.round(rent * 1.1);   // 一般: 1ヶ月+税
-    const feeL        = Math.round(rent * 0.55);  // LIFE: 0.5ヶ月+税
-    const totalG      = shikikinAmt + reikinAmt + mae + feeG + insurance;
-    const totalL      = shikikinAmt + reikinAmt + mae + feeL + insurance;
-    const saving      = totalG - totalL;
-
-    document.getElementById('simRentVal').textContent = rent.toLocaleString('ja-JP');
-    document.getElementById('r-shikikin-g').textContent = shikikinAmt ? fmt(shikikinAmt)+'円' : 'なし';
-    document.getElementById('r-shikikin-l').textContent = shikikinAmt ? fmt(shikikinAmt)+'円' : 'なし';
-    document.getElementById('r-reikin-g').textContent   = reikinAmt   ? fmt(reikinAmt)+'円'   : 'なし';
-    document.getElementById('r-reikin-l').textContent   = reikinAmt   ? fmt(reikinAmt)+'円'   : 'なし';
-    document.getElementById('r-mae-g').textContent      = fmt(mae)+'円';
-    document.getElementById('r-mae-l').textContent      = fmt(mae)+'円';
-    document.getElementById('r-fee-g').textContent      = fmt(feeG)+'円';
-    document.getElementById('r-fee-l').textContent      = fmt(feeL)+'円';
-    document.getElementById('r-total-g').textContent    = fmt(totalG)+'円';
-    document.getElementById('r-total-l').textContent    = fmt(totalL)+'円';
-    document.getElementById('r-saving').textContent     = fmt(saving);
-  }
-  calcSim();
-  document.getElementById('simRent').addEventListener('input', calcSim);
-  document.getElementById('simShikikin').addEventListener('change', calcSim);
-  document.getElementById('simReikin').addEventListener('change', calcSim);
 </script>
 </div>
 <a class="line-fixed" href="https://lin.ee/xNyg5u7" onclick="gtag(\'event\',\'line_click\',{\'event_category\':\'contact\',\'event_label\':\'line\'})" rel="noopener" target="_blank">
